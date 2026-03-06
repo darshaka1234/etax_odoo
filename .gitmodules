@@ -1,0 +1,4 @@
+[submodule "jaylinnyc/nexus_odoo_thailand_etax"]
+	path = jaylinnyc/nexus_odoo_thailand_etax
+	url = git@github.com:jaylinnyc/nexus_odoo_thailand_etax.git
+	branch = 19
